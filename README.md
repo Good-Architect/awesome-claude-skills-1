@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- [revit-mcp-drafting](https://github.com/Good-Architect/revit-mcp-drafting) - Produce and edit Autodesk Revit drawing sets through an MCP server, with Revit API gotchas, straight leaders, sheet alignment, renumbering and PDF issue.
 
 ## 📰 Articles & Blog Posts
 
